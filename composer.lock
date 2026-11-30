@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8f0f869f4083e029f0f8cf81fde83df2",
+    "content-hash": "e6012d68164864e8e2cdc6e92c281a29",
     "packages": [],
     "packages-dev": [
         {
@@ -1355,6 +1355,38 @@
                 "source": "https://github.com/iamcal/SQLParser/tree/v0.6"
             },
             "time": "2025-03-17T16:59:46+00:00"
+        },
+        {
+            "name": "jlbelanger/ci",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "git@github.com:jlbelanger/ci.git",
+                "reference": "ee47ee8edbcf41b85ecdb8f6d72eb19e3bedcf78"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/jlbelanger/ci/zipball/ee47ee8edbcf41b85ecdb8f6d72eb19e3bedcf78",
+                "reference": "ee47ee8edbcf41b85ecdb8f6d72eb19e3bedcf78",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.4"
+            },
+            "require-dev": {
+                "squizlabs/php_codesniffer": "^4.0.4"
+            },
+            "default-branch": true,
+            "type": "library",
+            "license": [
+                "GPL-3.0-only"
+            ],
+            "description": "Code style guide.",
+            "support": {
+                "source": "https://github.com/jlbelanger/ci/tree/main",
+                "issues": "https://github.com/jlbelanger/ci/issues"
+            },
+            "time": "2026-11-30T00:20:09+00:00"
         },
         {
             "name": "larastan/larastan",
@@ -8894,12 +8926,14 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "jlbelanger/ci": 20
+    },
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.4"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

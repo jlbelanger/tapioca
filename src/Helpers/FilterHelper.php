@@ -55,7 +55,7 @@ class FilterHelper
 		foreach ($filter as $key => $data) {
 			if (!is_array($data)) {
 				throw JsonApiException::generate([
-					'title' => __("Parameter ':key' has missing operation.", ['key' => "filter[$key]"]),
+					'title' => __("Parameter ':key' has missing operation.", ['key' => 'filter[' . $key . ']']),
 					'detail' => __('eg. :example', ['example' => '?filter[foo][eq]=bar']),
 				], 400);
 			}
@@ -63,7 +63,7 @@ class FilterHelper
 			foreach ($data as $op => $value) {
 				if (!array_key_exists($op, self::$filterOps)) {
 					throw JsonApiException::generate([
-						'title' => __("Parameter ':key' has invalid operation.", ['key' => "filter[$key][$op]"]),
+						'title' => __("Parameter ':key' has invalid operation.", ['key' => 'filter[' . $key . '][' . $op . ']']),
 						'detail' => __('Permitted operations: :list', ['list' => implode(', ', array_keys(self::$filterOps))]),
 					], 400);
 				}

@@ -29,7 +29,7 @@ class RelationshipsHelper
 				throw JsonApiException::generate([
 					'title' => __("Relationship type ':key' is invalid.", ['key' => $key]),
 					'source' => [
-						'pointer' => "/data/relationships/$key",
+						'pointer' => '/data/relationships/' . $key,
 					],
 				], 400);
 			}
@@ -47,7 +47,7 @@ class RelationshipsHelper
 				throw JsonApiException::generate([
 					'title' => __("Relationship type ':key' is not supported.", ['key' => $className]),
 					'source' => [
-						'pointer' => "/data/relationships/$key",
+						'pointer' => '/data/relationships/' . $key,
 					],
 				], 400);
 			}

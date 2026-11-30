@@ -110,7 +110,7 @@ class RelationshipsHasManyHelper
 				throw JsonApiException::generate([
 					'title' => __("Record with id ':id' and type ':type' not found in 'included'.", ['id' => $rel['id'], 'type' => $rel['type']]),
 					'source' => [
-						'pointer' => "/data/relationships/$key",
+						'pointer' => '/data/relationships/' . $key,
 					],
 				], 400);
 			}
@@ -137,7 +137,7 @@ class RelationshipsHasManyHelper
 					throw JsonApiException::generate([
 						'title' => __("Record with id ':id' and type ':type' does not exist.", ['id' => $rel['id'], 'type' => $rel['type']]),
 						'source' => [
-							'pointer' => "/data/relationships/$key/data/$i",
+							'pointer' => '/data/relationships/' . $key . '/data/' . $i,
 						],
 					], 422);
 				}
