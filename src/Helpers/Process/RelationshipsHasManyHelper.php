@@ -77,7 +77,7 @@ class RelationshipsHasManyHelper
 		}
 
 		// Delete the models.
-		$recordsToDelete->delete();
+		$relModel->whereIn($relModel->getKeyName(), array_keys($deletedData))->delete();
 
 		return [
 			'ids' => $deleteIds,
