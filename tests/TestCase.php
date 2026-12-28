@@ -32,6 +32,9 @@ abstract class TestCase extends BaseTestCase
 	{
 		$class = new ReflectionClass($obj);
 		$method = $class->getMethod($name);
+		if ($method->isStatic()) {
+			return $method->invokeArgs(null, $args);
+		}
 		return $method->invokeArgs($obj, $args);
 	}
 

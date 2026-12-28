@@ -128,9 +128,7 @@ class BodyValidationMiddleware
 			$newKey = ($prefix ? $prefix . '.' : '') . $key;
 			if (is_array($value)) {
 				$data = self::decodeValues($value, $data, $newKey);
-			} elseif (!is_string($value)) { // Eg. Illuminate\Http\UploadedFile.
-				$data[$newKey] = $value;
-			} else {
+			} elseif (is_string($value)) { // Ignore Illuminate\Http\UploadedFile.
 				$data[$newKey] = json_decode($value, true);
 			}
 		}

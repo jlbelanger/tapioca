@@ -15,7 +15,7 @@ There are other Laravel packages that already do the same thing, and they probab
 
 ## Requirements
 
-- PHP 8.4+
+- PHP 8.6+
 - [Laravel](https://laravel.com/) 10+
 
 ## Install

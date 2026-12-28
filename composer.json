@@ -12,15 +12,15 @@
 		}
 	],
 	"require": {
-		"php": "^8.4"
+		"php": "^8.6"
 	},
 	"require-dev": {
-		"jlbelanger/ci": "dev-main#ee47ee8edbcf41b85ecdb8f6d72eb19e3bedcf78",
-		"orchestra/testbench": "^10.8.0",
-		"phpunit/phpunit": "^12.5.4",
-		"squizlabs/php_codesniffer": "^4.0.1",
-		"phpstan/phpstan": "^2.1.33",
-		"larastan/larastan": "^3.8.1"
+		"jlbelanger/ci": "dev-main#186b0245d6b23da67936cdf4c595c3b4170018dd",
+		"orchestra/testbench": "^11.5.1",
+		"phpunit/phpunit": "^13.4.0",
+		"squizlabs/php_codesniffer": "^4.0.4",
+		"phpstan/phpstan": "^2.4.1",
+		"larastan/larastan": "^3.16.0"
 	},
 	"autoload": {
 		"psr-4": {
@@ -32,6 +32,8 @@
 			"Jlbelanger\\Tapioca\\Tests\\": "tests"
 		}
 	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"repositories": [
 		{
 			"type": "vcs",

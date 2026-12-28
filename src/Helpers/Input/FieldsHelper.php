@@ -18,7 +18,7 @@ class FieldsHelper
 
 		if (is_array($fields)) {
 			foreach ($fields as $key => $values) {
-				$values = explode(',', $values);
+				$values = explode(',', (string) $values);
 				$values = array_map('trim', $values);
 				$fields[$key] = $values;
 			}
